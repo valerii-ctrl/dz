@@ -1,0 +1,38 @@
+octave:1> x=1;
+octave:2> y=1+1i;
+octave:3> Fs=44.1e3;
+octave:4> t=0:1/Fs:1;
+octave:5> f=1e3;
+octave:6> A=sin(2*pi*f*t);
+octave:7> plot(A);
+octave:8> f1=10;
+octave:9> f2=20;
+octave:10> f3=30;
+octave:11> A1=(2*pi*f1*t);
+octave:12> A2=(2*pi*f2*t);
+octave:13> A3=(2*pi*f3*t);
+octave:14> Asum=A1+A2+A3;
+octave:15> plot(Asum);
+octave:16> A_fft=fft(Asum);
+octave:17> plot(Asum);
+octave:18> A_fft_mag=abs(A_fft);
+octave:19> A_fft_angle=angle(A_fft);
+octave:20> plot(A_fft_mag);
+octave:21> warning: invalid zoom region
+A_cmix=sin(2*pi*f1*t)+1i*cos(2*pi*f1*t);
+octave:22> plot(A_cmix);
+octave:23> A_cmix_1=exp(2*pi*li*f*t);
+error: 'li' undefined near line 1, column 19
+octave:24> A_cmix_1=exp(2*pi*1i*f*t);
+octave:25> plot(A_cmix_1);
+octave:26> A_fft_1=fft(A_cmix);
+octave:27> plot(A_fft_1);
+octave:28> A_fft_mag=abs(A_fft_1);
+octave:29> plot(A_fft_mag_1);
+error: 'A_fft_mag_1' undefined near line 1, column 6
+octave:30> plot(A_fft_mag_1);
+error: 'A_fft_mag_1' undefined near line 1, column 6
+octave:31> plot(A_fft_mag_l);
+error: 'A_fft_mag_l' undefined near line 1, column 6
+octave:32> A_fft_mag_1=abs(A_fft_1);
+octave:33> plot(A_fft_mag_1);
